@@ -1,0 +1,838 @@
+{
+  "categories": {
+    "01-sjtu": "上海交通大学（SJTU）专属模板",
+    "02-academic-papers": "学术论文、顶会与 arXiv 预印本",
+    "03-lab-and-course-reports": "实验报告与通用课程报告",
+    "04-tech-reports-and-books": "技术报告、工作论文、笔记与书籍",
+    "05-competitions-and-slides": "数学建模竞赛、幻灯片、简历与其他学位参考"
+  },
+  "templates": [
+    {
+      "id": "sjtu-thesis",
+      "category": "01-sjtu",
+      "folder": "SJTUThesis",
+      "name": "上海交通大学学位论文模板 (SJTUThesis)",
+      "repo": "sjtug/SJTUThesis",
+      "url": "https://github.com/sjtug/SJTUThesis.git",
+      "compiler": "xelatex",
+      "language": "zh+en",
+      "tags": [
+        "sjtu",
+        "交大",
+        "毕业论文",
+        "学位论文",
+        "本科",
+        "硕士",
+        "博士",
+        "thesis"
+      ],
+      "description": "SJTUG 官方维护的上海交通大学本/硕/博学位论文模板，严格遵循交大排版规范。"
+    },
+    {
+      "id": "sjtu-tex",
+      "category": "01-sjtu",
+      "folder": "SJTUTeX",
+      "name": "上海交通大学 TeX 宏包集 (SJTUTeX)",
+      "repo": "sjtug/SJTUTeX",
+      "url": "https://github.com/sjtug/SJTUTeX.git",
+      "compiler": "xelatex",
+      "language": "zh+en",
+      "tags": [
+        "sjtu",
+        "交大",
+        "sjtureport",
+        "sjtuarticle",
+        "sjtuthesis",
+        "宏包",
+        "课程报告",
+        "课程论文"
+      ],
+      "description": "SJTUG 维护的核心宏包仓库，包含 sjtuthesis、sjtureport（课程报告）与 sjtuarticle（课程小论文）文档类。"
+    },
+    {
+      "id": "sjtu-beamer",
+      "category": "01-sjtu",
+      "folder": "SJTUBeamer",
+      "name": "上海交通大学官方 Beamer 幻灯片 (SJTUBeamer)",
+      "repo": "sjtug/SJTUBeamer",
+      "url": "https://github.com/sjtug/SJTUBeamer.git",
+      "compiler": "xelatex",
+      "language": "zh+en",
+      "tags": [
+        "sjtu",
+        "交大",
+        "ppt",
+        "beamer",
+        "答辩",
+        "组会",
+        "汇报",
+        "slides"
+      ],
+      "description": "遵循交大 VI 视觉形象规范的官方 Beamer 幻灯片模板，适合毕业答辩、组会汇报和课堂展示。"
+    },
+    {
+      "id": "sjtu-beamer-min",
+      "category": "01-sjtu",
+      "folder": "SJTUBeamermin",
+      "name": "交大极简 Beamer 幻灯片 (SJTUBeamermin)",
+      "repo": "LogCreative/SJTUBeamermin",
+      "url": "https://github.com/LogCreative/SJTUBeamermin.git",
+      "compiler": "xelatex",
+      "language": "zh+en",
+      "tags": [
+        "sjtu",
+        "交大",
+        "ppt",
+        "beamer",
+        "极简",
+        "汇报"
+      ],
+      "description": "轻量极简版交大 VI 风格 Beamer 演示文稿模板。"
+    },
+    {
+      "id": "sjtu-ji-beamer",
+      "category": "01-sjtu",
+      "folder": "ji-beamer-template",
+      "name": "交大密院 Beamer 模板 (UM-SJTU JI)",
+      "repo": "tc-imba/ji-beamer-template",
+      "url": "https://github.com/tc-imba/ji-beamer-template.git",
+      "compiler": "xelatex",
+      "language": "en",
+      "tags": [
+        "sjtu",
+        "ji",
+        "密院",
+        "beamer",
+        "ppt",
+        "slides"
+      ],
+      "description": "面向上海交大密西根学院（UM-SJTU JI）课程展示与答辩的 Beamer 模板。"
+    },
+    {
+      "id": "sjtu-report",
+      "category": "01-sjtu",
+      "folder": "SJTUReport",
+      "name": "交大课程与实验报告模板 (SJTUReport)",
+      "repo": "ShabbyGayBar/SJTUReport",
+      "url": "https://github.com/ShabbyGayBar/SJTUReport.git",
+      "compiler": "xelatex",
+      "language": "zh",
+      "tags": [
+        "sjtu",
+        "交大",
+        "实验报告",
+        "课程报告",
+        "大作业",
+        "report",
+        "lab"
+      ],
+      "description": "沿用 SJTUThesis 样式但去除大论文繁琐结构的交大日常课程报告与实验报告模板。"
+    },
+    {
+      "id": "sjtu-report-mini",
+      "category": "01-sjtu",
+      "folder": "SJTU-Report-mini",
+      "name": "交大极简中文报告模板 (SJTU-Report-mini)",
+      "repo": "zhliuworks/SJTU-Report-mini",
+      "url": "https://github.com/zhliuworks/SJTU-Report-mini.git",
+      "compiler": "xelatex",
+      "language": "zh",
+      "tags": [
+        "sjtu",
+        "交大",
+        "极简",
+        "作业",
+        "实验报告",
+        "课程报告"
+      ],
+      "description": "轻量简洁的中文交大平时作业、实验报告与短篇课程报告模板。"
+    },
+    {
+      "id": "sjtu-term-paper",
+      "category": "01-sjtu",
+      "folder": "SJTU-TermPaper",
+      "name": "交大课程大作业模板 (SJTU-TermPaper)",
+      "repo": "pengzhenghao/SJTU-TermPaper",
+      "url": "https://github.com/pengzhenghao/SJTU-TermPaper.git",
+      "compiler": "xelatex",
+      "language": "zh+en",
+      "tags": [
+        "sjtu",
+        "交大",
+        "大作业",
+        "组队",
+        "多作者",
+        "课程论文",
+        "term paper"
+      ],
+      "description": "极简交大课程大作业/项目论文模板，原生支持多作者组队作业。"
+    },
+    {
+      "id": "sjtu-course-template",
+      "category": "01-sjtu",
+      "folder": "SJTU_Course_Template_Latex",
+      "name": "交大通用课程模板 (SJTU_Course_Template)",
+      "repo": "Jiazhen-Lei/SJTU_Course_Template_Latex",
+      "url": "https://github.com/Jiazhen-Lei/SJTU_Course_Template_Latex.git",
+      "compiler": "xelatex",
+      "language": "zh",
+      "tags": [
+        "sjtu",
+        "交大",
+        "课程作业",
+        "实验报告",
+        "通用"
+      ],
+      "description": "适合各类专业课作业与实验报告的交大通用 LaTeX 模板。"
+    },
+    {
+      "id": "sjtu-cs-report",
+      "category": "01-sjtu",
+      "folder": "report-template-cs",
+      "name": "交大电院/CS 中英双语报告模板",
+      "repo": "jayin92/report-template",
+      "url": "https://github.com/jayin92/report-template.git",
+      "compiler": "xelatex",
+      "language": "zh+en",
+      "tags": [
+        "sjtu",
+        "电院",
+        "seiee",
+        "cs",
+        "计算机",
+        "代码",
+        "实验报告",
+        "双语"
+      ],
+      "description": "电院与计算机专业常用的中英双语课程/实验报告模板，内置代码高亮配置。"
+    },
+    {
+      "id": "sjtu-grad-proposal",
+      "category": "01-sjtu",
+      "folder": "SJTU-Thesis-Proposal",
+      "name": "交大研究生开题/中期/进展报告",
+      "repo": "NemoYuan2008/SJTU-Thesis-Proposal",
+      "url": "https://github.com/NemoYuan2008/SJTU-Thesis-Proposal.git",
+      "compiler": "xelatex",
+      "language": "zh",
+      "tags": [
+        "sjtu",
+        "交大",
+        "研究生",
+        "硕士",
+        "博士",
+        "开题报告",
+        "中期检查",
+        "年度进展"
+      ],
+      "description": "对照交大研究生院 Word 模板还原的开题报告、硕士中期报告与博士年度进展报告。"
+    },
+    {
+      "id": "sjtu-bachelor-proposal",
+      "category": "01-sjtu",
+      "folder": "SJTU-Bachelor-Thesis-Proposal",
+      "name": "交大本科毕设开题报告",
+      "repo": "zh1-z/SJTU-Bachelor-Thesis-Proposal-Latex-Template",
+      "url": "https://github.com/zh1-z/SJTU-Bachelor-Thesis-Proposal-Latex-Template.git",
+      "compiler": "xelatex",
+      "language": "zh",
+      "tags": [
+        "sjtu",
+        "交大",
+        "本科",
+        "毕设",
+        "开题报告",
+        "proposal"
+      ],
+      "description": "上海交通大学本科生毕业设计（论文）开题报告 LaTeX 模板。"
+    },
+    {
+      "id": "sjtu-bachelor-midterm",
+      "category": "01-sjtu",
+      "folder": "SJTU-Bachelor-Thesis-Midterm",
+      "name": "交大本科毕设中期检查报告",
+      "repo": "zh1-z/SJTU-Bachelor-Thesis-Midterm-Latex-Template",
+      "url": "https://github.com/zh1-z/SJTU-Bachelor-Thesis-Midterm-Latex-Template.git",
+      "compiler": "xelatex",
+      "language": "zh",
+      "tags": [
+        "sjtu",
+        "交大",
+        "本科",
+        "毕设",
+        "中期检查",
+        "midterm"
+      ],
+      "description": "上海交通大学本科生毕业设计（论文）中期检查报告 LaTeX 模板。"
+    },
+    {
+      "id": "sjtu-modern-typst",
+      "category": "01-sjtu",
+      "folder": "modern-sjtu-report-typst",
+      "name": "交大现代实验报告 (Typst)",
+      "repo": "StellarLane/modern-sjtu-report",
+      "url": "https://github.com/StellarLane/modern-sjtu-report.git",
+      "compiler": "typst",
+      "language": "zh+en",
+      "tags": [
+        "sjtu",
+        "交大",
+        "typst",
+        "实验报告",
+        "生医工",
+        "电院",
+        "现代"
+      ],
+      "description": "基于 Typst 的现代交大通用实验报告模板（需安装 Typst 或在 Typst Web 使用）。"
+    },
+    {
+      "id": "arxiv-style",
+      "category": "02-academic-papers",
+      "folder": "arxiv-style",
+      "name": "arXiv 单栏预印本 (NeurIPS 风)",
+      "repo": "kourgeorge/arxiv-style",
+      "url": "https://github.com/kourgeorge/arxiv-style.git",
+      "compiler": "pdflatex",
+      "language": "en",
+      "tags": [
+        "arxiv",
+        "preprint",
+        "预印本",
+        "neurips",
+        "单栏",
+        "学术论文",
+        "ml",
+        "ai"
+      ],
+      "description": "极受欢迎的轻量单栏 arXiv 预印本模板，基于 NeurIPS 风格，结构干净。"
+    },
+    {
+      "id": "arxiv-twocol",
+      "category": "02-academic-papers",
+      "folder": "arXiv-template-twocol",
+      "name": "arXiv 双栏预印本模板",
+      "repo": "yujmo/arXiv-template",
+      "url": "https://github.com/yujmo/arXiv-template.git",
+      "compiler": "pdflatex",
+      "language": "en",
+      "tags": [
+        "arxiv",
+        "preprint",
+        "预印本",
+        "双栏",
+        "期刊风",
+        "学术论文"
+      ],
+      "description": "面向 arXiv PDF 优化的双栏类期刊排版预印本模板，依赖极少。"
+    },
+    {
+      "id": "arxiv-tex",
+      "category": "02-academic-papers",
+      "folder": "arXivTeX",
+      "name": "模块化现代 arXiv 模板 (arXivTeX)",
+      "repo": "wanghao9610/arXivTeX",
+      "url": "https://github.com/wanghao9610/arXivTeX.git",
+      "compiler": "pdflatex",
+      "language": "en",
+      "tags": [
+        "arxiv",
+        "preprint",
+        "模块化",
+        "现代",
+        "算法",
+        "学术论文"
+      ],
+      "description": "模块化、紧凑现代的 arXiv 预印本模板，内置配色与算法/图表快捷宏。"
+    },
+    {
+      "id": "cvpr-author-kit",
+      "category": "02-academic-papers",
+      "folder": "cvpr-author-kit",
+      "name": "CVPR / ICCV 官方作者套件",
+      "repo": "cvpr-org/author-kit",
+      "url": "https://github.com/cvpr-org/author-kit.git",
+      "compiler": "pdflatex",
+      "language": "en",
+      "tags": [
+        "cvpr",
+        "iccv",
+        "计算机视觉",
+        "cv",
+        "顶会",
+        "官方",
+        "论文"
+      ],
+      "description": "CVF 官方维护的 CVPR / ICCV 论文模板与投稿规范。"
+    },
+    {
+      "id": "cvpr-modular",
+      "category": "02-academic-papers",
+      "folder": "cvpr-latex-template",
+      "name": "CVPR 模块化增强模板",
+      "repo": "apoorvkh/cvpr-latex-template",
+      "url": "https://github.com/apoorvkh/cvpr-latex-template.git",
+      "compiler": "pdflatex",
+      "language": "en",
+      "tags": [
+        "cvpr",
+        "模块化",
+        "arxiv",
+        "camera-ready",
+        "review",
+        "顶会"
+      ],
+      "description": "基于 CVPR 官方套件的模块化模板，支持 review / final / arXiv 模式一键切换。"
+    },
+    {
+      "id": "acl-style-files",
+      "category": "02-academic-papers",
+      "folder": "acl-style-files",
+      "name": "ACL / EMNLP 官方论文模板",
+      "repo": "acl-org/acl-style-files",
+      "url": "https://github.com/acl-org/acl-style-files.git",
+      "compiler": "pdflatex",
+      "language": "en",
+      "tags": [
+        "acl",
+        "emnlp",
+        "naacl",
+        "nlp",
+        "自然语言处理",
+        "顶会",
+        "官方"
+      ],
+      "description": "国际计算语言学协会（ACL）官方样式文件与论文模板。"
+    },
+    {
+      "id": "iclr-master",
+      "category": "02-academic-papers",
+      "folder": "iclr-master-template",
+      "name": "ICLR 官方论文模板",
+      "repo": "ICLR/Master-Template",
+      "url": "https://github.com/ICLR/Master-Template.git",
+      "compiler": "pdflatex",
+      "language": "en",
+      "tags": [
+        "iclr",
+        "深度学习",
+        "机器学习",
+        "ml",
+        "ai",
+        "顶会",
+        "官方"
+      ],
+      "description": "ICLR 国际学习表征会议官方 Master 论文模板。"
+    },
+    {
+      "id": "ieee-enhanced",
+      "category": "02-academic-papers",
+      "folder": "ieee-enhanced",
+      "name": "IEEE 期刊/会议增强版模板",
+      "repo": "latextemplates/ieee-enhanced",
+      "url": "https://github.com/latextemplates/ieee-enhanced.git",
+      "compiler": "pdflatex",
+      "language": "en",
+      "tags": [
+        "ieee",
+        "ieeetran",
+        "会议",
+        "期刊",
+        "双栏",
+        "工科",
+        "论文"
+      ],
+      "description": "基于官方 IEEEtran 增强的现代模板，预配 microtype、超链接与 DOI 引用。"
+    },
+    {
+      "id": "acm-enhanced",
+      "category": "02-academic-papers",
+      "folder": "acm-enhanced",
+      "name": "ACM 期刊/会议增强版模板",
+      "repo": "latextemplates/acm-enhanced",
+      "url": "https://github.com/latextemplates/acm-enhanced.git",
+      "compiler": "pdflatex",
+      "language": "en",
+      "tags": [
+        "acm",
+        "acmart",
+        "siggraph",
+        "chi",
+        "会议",
+        "期刊",
+        "论文"
+      ],
+      "description": "基于官方 acmart 增强的现代 ACM 论文模板。"
+    },
+    {
+      "id": "minimal-paper",
+      "category": "02-academic-papers",
+      "folder": "minimal-latex-paper",
+      "name": "极简高可读性英文研究论文",
+      "repo": "pmichaillat/latex-paper",
+      "url": "https://github.com/pmichaillat/latex-paper.git",
+      "compiler": "pdflatex",
+      "language": "en",
+      "tags": [
+        "paper",
+        "极简",
+        "研究论文",
+        "经管",
+        "社科",
+        "working paper"
+      ],
+      "description": "极简、高可读性的英文研究论文模板，自带在线附录与写作规范。"
+    },
+    {
+      "id": "general-eng-lab",
+      "category": "03-lab-and-course-reports",
+      "folder": "neu-latex-template",
+      "name": "通用工科/信息类实验报告",
+      "repo": "10-OASIS-01/neu-latex-template",
+      "url": "https://github.com/10-OASIS-01/neu-latex-template.git",
+      "compiler": "xelatex",
+      "language": "zh",
+      "tags": [
+        "实验报告",
+        "工科",
+        "自动化",
+        "人工智能",
+        "计算机",
+        "代码",
+        "matlab",
+        "python"
+      ],
+      "description": "面向工科/信息类专业的中文实验报告模板，内置代码高亮、子图与参考文献排版。"
+    },
+    {
+      "id": "pku-exp-report",
+      "category": "03-lab-and-course-reports",
+      "folder": "pku-experimental-report",
+      "name": "通用课程/实验报告模板 (北大风)",
+      "repo": "xiaoxuan-yu/template-for-experimental-report",
+      "url": "https://github.com/xiaoxuan-yu/template-for-experimental-report.git",
+      "compiler": "xelatex",
+      "language": "zh",
+      "tags": [
+        "实验报告",
+        "课程报告",
+        "大作业",
+        "通用",
+        "中文"
+      ],
+      "description": "结构清晰的通用高校课程与实验报告模板，封面与校徽易于替换。"
+    },
+    {
+      "id": "whucs-lab",
+      "category": "03-lab-and-course-reports",
+      "folder": "WHUCS-LaTeX",
+      "name": "计算机实验报告模板参考 (WHUCS)",
+      "repo": "wjy-yy/WHUCS-LaTeX",
+      "url": "https://github.com/wjy-yy/WHUCS-LaTeX.git",
+      "compiler": "xelatex",
+      "language": "zh",
+      "tags": [
+        "实验报告",
+        "计算机",
+        "cs",
+        "代码",
+        "指引"
+      ],
+      "description": "排版精致、说明详尽的计算机类实验报告参考模板。"
+    },
+    {
+      "id": "uestc-report",
+      "category": "03-lab-and-course-reports",
+      "folder": "UESTC-report-template",
+      "name": "电子信息类实验报告参考 (UESTC)",
+      "repo": "404-NOTFOUND-Coder/UESTC--report--template",
+      "url": "https://github.com/404-NOTFOUND-Coder/UESTC--report--template.git",
+      "compiler": "xelatex",
+      "language": "zh",
+      "tags": [
+        "实验报告",
+        "电子",
+        "通信",
+        "工科"
+      ],
+      "description": "适合电子信息与工科实验报告参考的中文模板。"
+    },
+    {
+      "id": "seu-report",
+      "category": "03-lab-and-course-reports",
+      "folder": "SEU-report-template",
+      "name": "高校实验报告模板参考 (SEU)",
+      "repo": "TideDra/Latex-Report-Template-for-SEU",
+      "url": "https://github.com/TideDra/Latex-Report-Template-for-SEU.git",
+      "compiler": "xelatex",
+      "language": "zh",
+      "tags": [
+        "实验报告",
+        "课程报告",
+        "参考"
+      ],
+      "description": "规整简洁的中文高校实验报告模板参考。"
+    },
+    {
+      "id": "physics-exp-ref",
+      "category": "03-lab-and-course-reports",
+      "folder": "phy_exp-zju",
+      "name": "大学物理实验报告排版参考",
+      "repo": "YuNa-Zju/phy_exp",
+      "url": "https://github.com/YuNa-Zju/phy_exp.git",
+      "compiler": "xelatex",
+      "language": "zh",
+      "tags": [
+        "大物实验",
+        "物理实验",
+        "误差分析",
+        "三线表",
+        "siunitx",
+        "试验报告"
+      ],
+      "description": "高质量大学物理实验报告参考，含三线表、不确定度分析与物理单位规范写法。"
+    },
+    {
+      "id": "eisvogel-pandoc",
+      "category": "03-lab-and-course-reports",
+      "folder": "eisvogel-pandoc",
+      "name": "Eisvogel (Markdown 转 PDF 精美报告)",
+      "repo": "wandmalfarbe/pandoc-latex-template",
+      "url": "https://github.com/wandmalfarbe/pandoc-latex-template.git",
+      "compiler": "pandoc+xelatex",
+      "language": "zh+en",
+      "tags": [
+        "markdown",
+        "pandoc",
+        "eisvogel",
+        "技术报告",
+        "作业",
+        "笔记"
+      ],
+      "description": "极高颜值的 Pandoc LaTeX 模板，写 Markdown 即可导出带封面与代码块的精美 PDF 报告（需安装 Pandoc）。"
+    },
+    {
+      "id": "industry-tech-report",
+      "category": "04-tech-reports-and-books",
+      "folder": "industry-tech-report-template",
+      "name": "AI 大厂风技术报告 (DeepMind/Meta 风格)",
+      "repo": "ShenzheZhu/industry-tech-report-template",
+      "url": "https://github.com/ShenzheZhu/industry-tech-report-template.git",
+      "compiler": "pdflatex",
+      "language": "en",
+      "tags": [
+        "技术报告",
+        "tech report",
+        "deepmind",
+        "ai",
+        "白皮书",
+        "preprint"
+      ],
+      "description": "仿 Google DeepMind / Meta AI 等前沿实验室风格的现代技术报告与白皮书模板。"
+    },
+    {
+      "id": "elegant-paper",
+      "category": "04-tech-reports-and-books",
+      "folder": "ElegantPaper",
+      "name": "ElegantPaper 工作论文/中短篇报告",
+      "repo": "ElegantLaTeX/ElegantPaper",
+      "url": "https://github.com/ElegantLaTeX/ElegantPaper.git",
+      "compiler": "xelatex",
+      "language": "zh+en",
+      "tags": [
+        "elegant",
+        "工作论文",
+        "报告",
+        "中文",
+        "美观"
+      ],
+      "description": "ElegantLaTeX 出品，中文支持极佳，适合工作论文、调研报告与课程论文。"
+    },
+    {
+      "id": "elegant-note",
+      "category": "04-tech-reports-and-books",
+      "folder": "ElegantNote",
+      "name": "ElegantNote 学习笔记/实验记录",
+      "repo": "ElegantLaTeX/ElegantNote",
+      "url": "https://github.com/ElegantLaTeX/ElegantNote.git",
+      "compiler": "xelatex",
+      "language": "zh+en",
+      "tags": [
+        "elegant",
+        "笔记",
+        "实验记录",
+        "讲义",
+        "中文"
+      ],
+      "description": "优雅清爽的中文笔记与实验记录模板，自带定理/例题/提示框样式。"
+    },
+    {
+      "id": "elegant-book",
+      "category": "04-tech-reports-and-books",
+      "folder": "ElegantBook",
+      "name": "ElegantBook 长篇项目报告/书籍/手册",
+      "repo": "ElegantLaTeX/ElegantBook",
+      "url": "https://github.com/ElegantLaTeX/ElegantBook.git",
+      "compiler": "xelatex",
+      "language": "zh+en",
+      "tags": [
+        "elegant",
+        "书籍",
+        "长篇报告",
+        "技术手册",
+        "结题报告",
+        "中文"
+      ],
+      "description": "适合长篇科研结题报告、课程讲义、技术手册与专著排版的中文精品模板。"
+    },
+    {
+      "id": "tufte-latex",
+      "category": "04-tech-reports-and-books",
+      "folder": "tufte-latex",
+      "name": "Tufte-LaTeX 经典旁注排版",
+      "repo": "Tufte-LaTeX/tufte-latex",
+      "url": "https://github.com/Tufte-LaTeX/tufte-latex.git",
+      "compiler": "pdflatex",
+      "language": "en",
+      "tags": [
+        "tufte",
+        "旁注",
+        "讲义",
+        "handout",
+        "分析报告",
+        "book"
+      ],
+      "description": "Edward Tufte 经典宽边栏旁注排版风格，适合高信息密度讲义与分析报告。"
+    },
+    {
+      "id": "kaobook",
+      "category": "04-tech-reports-and-books",
+      "folder": "kaobook",
+      "name": "kaobook 现代旁注长报告/书籍",
+      "repo": "fmarotta/kaobook",
+      "url": "https://github.com/fmarotta/kaobook.git",
+      "compiler": "xelatex",
+      "language": "en",
+      "tags": [
+        "kaobook",
+        "旁注",
+        "长报告",
+        "论文",
+        "书籍",
+        "现代"
+      ],
+      "description": "融合 Tufte 旁注美学的现代长报告与专著类模板，适合图文并茂的技术报告。"
+    },
+    {
+      "id": "cumcm-thesis",
+      "category": "05-competitions-and-slides",
+      "folder": "CUMCMThesis",
+      "name": "全国大学生数学建模国赛模板 (CUMCM)",
+      "repo": "latexstudio/CUMCMThesis",
+      "url": "https://github.com/latexstudio/CUMCMThesis.git",
+      "compiler": "xelatex",
+      "language": "zh",
+      "tags": [
+        "数模",
+        "数学建模",
+        "国赛",
+        "cumcm",
+        "竞赛",
+        "论文"
+      ],
+      "description": "全国大学生数学建模竞赛（国赛）最常用的官方风格 LaTeX 论文模板。"
+    },
+    {
+      "id": "gmcm-thesis",
+      "category": "05-competitions-and-slides",
+      "folder": "GMCMthesis",
+      "name": "全国研究生数学建模研赛模板 (GMCM)",
+      "repo": "latexstudio/GMCMthesis",
+      "url": "https://github.com/latexstudio/GMCMthesis.git",
+      "compiler": "xelatex",
+      "language": "zh",
+      "tags": [
+        "数模",
+        "数学建模",
+        "研赛",
+        "研究生",
+        "gmcm",
+        "竞赛"
+      ],
+      "description": "中国研究生数学建模竞赛（研赛）规范 LaTeX 论文模板。"
+    },
+    {
+      "id": "metropolis-beamer",
+      "category": "05-competitions-and-slides",
+      "folder": "metropolis-beamer",
+      "name": "Metropolis 现代极简 Beamer 幻灯片",
+      "repo": "matze/mtheme",
+      "url": "https://github.com/matze/mtheme.git",
+      "compiler": "xelatex",
+      "language": "zh+en",
+      "tags": [
+        "beamer",
+        "metropolis",
+        "ppt",
+        "幻灯片",
+        "汇报",
+        "极简"
+      ],
+      "description": "学术界最流行的现代极简 Beamer 幻灯片主题，适合英文/双语学术报告。"
+    },
+    {
+      "id": "awesome-cv",
+      "category": "05-competitions-and-slides",
+      "folder": "Awesome-CV",
+      "name": "Awesome-CV 学术/求职简历模板",
+      "repo": "posquit0/Awesome-CV",
+      "url": "https://github.com/posquit0/Awesome-CV.git",
+      "compiler": "xelatex",
+      "language": "zh+en",
+      "tags": [
+        "cv",
+        "resume",
+        "简历",
+        "求职",
+        "申请",
+        "cover letter"
+      ],
+      "description": "GitHub 最高星的现代 LaTeX 简历与求职信模板。"
+    },
+    {
+      "id": "thuthesis-ref",
+      "category": "05-competitions-and-slides",
+      "folder": "thuthesis",
+      "name": "清华大学学位论文模板参考 (ThuThesis)",
+      "repo": "tuna/thuthesis",
+      "url": "https://github.com/tuna/thuthesis.git",
+      "compiler": "xelatex",
+      "language": "zh+en",
+      "tags": [
+        "thu",
+        "清华",
+        "学位论文",
+        "参考",
+        "thesis"
+      ],
+      "description": "清华大学 TUNA 维护的标杆级中文学位论文模板，可作排版技巧参考。"
+    },
+    {
+      "id": "ustcthesis-ref",
+      "category": "05-competitions-and-slides",
+      "folder": "ustcthesis",
+      "name": "中科大学位论文模板参考 (ustcthesis)",
+      "repo": "ustctug/ustcthesis",
+      "url": "https://github.com/ustctug/ustcthesis.git",
+      "compiler": "xelatex",
+      "language": "zh+en",
+      "tags": [
+        "ustc",
+        "中科大",
+        "学位论文",
+        "参考",
+        "thesis"
+      ],
+      "description": "中科大 TeX 用户组维护的高规范中文学位论文模板参考。"
+    }
+  ]
+}
